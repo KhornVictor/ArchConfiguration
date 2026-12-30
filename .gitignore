@@ -1,0 +1,106 @@
+# Ignore everything in ~/.config by default
+/*
+
+# Keep gitignore itself
+!.gitignore
+
+# --- Window manager & desktop shell ---
+!hypr/
+!noctalia/
+!quickshell/
+!nwg-displays/
+!nwg-look/
+
+# --- Terminals ---
+!kitty/
+!alacritty/
+!ghostty/
+!wezterm/
+!foot/
+
+# --- Editors ---
+!nvim/
+!helix/
+
+# --- Shells & prompts ---
+!zsh/
+!fish/
+!starship.toml
+!oh-my-posh/
+
+# --- CLI & system tools ---
+!fastfetch/
+!unifetch/
+!btop/
+!htop/
+!bat/
+!cava/
+!fzf/
+!glow/
+!mpv/
+!yay/
+!easyeffects/
+!rog/
+
+# --- Theming & GTK/Qt ---
+!gtk-3.0/
+!gtk-4.0/
+!qt5ct/
+!qt6ct/
+!kdeglobals
+!xsettingsd/
+!mimeapps.list
+!user-dirs.dirs
+!user-dirs.locale
+!dolphinrc
+!pavucontrol.ini
+
+# --- Browser flags only (not profiles) ---
+!brave-flags.conf
+!chrome-flags.conf
+
+# --- GNOME keybind backups ---
+!gnome-media-keys-backup.dconf
+!gnome-mutter-keybindings-backup.dconf
+!gnome-shell-keybindings-backup.dconf
+!gnome-wm-keybindings-backup.dconf
+
+# --- VS Code (settings, keybindings, snippets only) ---
+!Code/
+Code/*
+!Code/User/
+Code/User/*
+!Code/User/settings.json
+!Code/User/keybindings.json
+!Code/User/snippets/
+
+# --- OBS Studio (profiles & scenes only) ---
+!obs-studio/
+obs-studio/*
+!obs-studio/basic/
+obs-studio/basic/*
+!obs-studio/basic/profiles/
+!obs-studio/basic/scenes/
+
+# --- Optional: uncomment any you actively use ---
+# !sway/
+# !niri/
+# !labwc/
+# !scroll/
+# !mango/
+# !umbriel/
+# !xfce4/
+# !menus/
+# !Thunar/
+# !nautilus/
+# !image.png
+# !opencode/
+# !Open/
+
+# --- Safety net: ignore common junk/history inside tracked folders ---
+*.bak
+*.bak.*
+*.log
+*.cache
+*_history
+.DS_Store

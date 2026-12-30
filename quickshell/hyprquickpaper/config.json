@@ -1,0 +1,8 @@
+{
+    "wallpaper_path": "$HOME/Desktop/Photo/Wallpaper/",
+    "cache_path": "$HOME/.cache/quickshell/thumbs/",
+    "number_of_pictures": 7,
+    "border_color": "#ffffff",
+    "hover_scale": 1.08,
+    "cache_batch_size": 20
+}

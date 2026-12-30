@@ -1,0 +1,47 @@
+local env = {
+    "HYPRCURSOR_THEME,Bibata-Modern-Classic",
+    "HYPRCURSOR_SIZE,24",
+    "XCURSOR_THEME,Bibata-Modern-Classic",
+    "XCURSOR_SIZE,24",
+    "QT_CURSOR_THEME,Bibata-Modern-Classic",
+    "QT_CURSOR_SIZE,24",
+}
+
+for _, item in ipairs(env) do
+    local key, value = item:match("^([^,]+),(.+)$")
+    if key and value then
+        hl.env(key, value)
+    end
+end
+
+hl.config({
+    general = {
+        gaps_in = 3,
+        gaps_out = 6,
+        border_size = 2,
+        resize_on_border = true,
+        allow_tearing = true,
+        layout = "dwindle",
+    },
+
+    decoration = {
+        rounding = 12,
+        shadow = {
+            enabled = true,
+        },
+        active_opacity = 1,
+        inactive_opacity = 0.90,
+        fullscreen_opacity = 1.0,
+        dim_around = 0.5,
+        blur = {
+            enabled = true,
+            size = 8,
+            passes = 3,
+            new_optimizations = true,
+            ignore_opacity = true,
+            xray = false,
+            special = true,
+            vibrancy = 0.1696,
+        },
+    },
+})

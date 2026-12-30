@@ -1,0 +1,58 @@
+{
+    "workbench.colorTheme": "Monokai Pro (Filter Spectrum)",
+    "workbench.iconTheme": "material-icon-theme",
+    "files.autoSave": "afterDelay",
+    "explorer.confirmDelete": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "explorer.confirmDragAndDrop": false,
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "explorer.confirmPasteNative": false,
+    "editor.fontFamily": "'Cascadia Code', 'CaskaydiaCove Nerd Font', monospace",
+    "redhat.telemetry.enabled": true,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+        "*.qrc": "qt-core.qrcEditor"
+    },
+    "qt-core.additionalQtPaths": [
+        {
+            "name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+            "path": "/usr/bin/qmake"
+        }
+    ],
+    "frosted-glass-theme.fakeMica.enabled": true,
+    "workbench.colorCustomizations": {
+        "[Default Light Modern]": {
+            "activityBar.background": "#ffffffcc",
+            "breadcrumb.background": "#00000000",
+            "dropdown.background": "#ffffff4d",
+            "dropdown.border": "#cecece4d",
+            "editor.background": "#ffffffcc",
+            "editor.lineHighlightBorder": "#eeeeee4d",
+            "editorGroupHeader.tabsBackground": "#f8f8f8cc",
+            "editorGutter.background": "#00000000",
+            "editorPane.background": "#00000000",
+            "editorStickyScroll.background": "#ffffff66",
+            "input.background": "#ffffff4d",
+            "menu.background": "#ffffff99",
+            "menu.selectionForeground": "#000000",
+            "multiDiffEditor.background": "#00000000",
+            "notebook.cellEditorBackground": "#00000000",
+            "panel.background": "#ffffffcc",
+            "peekViewEditorGutter.background": "#00000000",
+            "peekViewResult.background": "#ffffff4d",
+            "peekViewTitle.background": "#f3f3f34d",
+            "sideBar.background": "#f8f8f8cc",
+            "sideBarSectionHeader.background": "#f8f8f84d",
+            "sideBarStickyScroll.background": "#f8f8f84d",
+            "sideBarTitle.background": "#00000000",
+            "statusBar.background": "#f8f8f8cc",
+            "statusBar.noFolderBackground": "#f8f8f8cc",
+            "tab.activeBackground": "#ffffff99",
+            "tab.inactiveBackground": "#00000000",
+            "terminal.background": "#00000000",
+            "welcomePage.tileBackground": "#f3f3f34d",
+            "welcomePage.tileHoverBackground": "#dfdfdf99"
+        }
+    }
+}
