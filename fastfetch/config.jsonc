@@ -4,8 +4,8 @@
     "type": "kitty",
     "source": "/home/victor/.config/fastfetch/logo/logo.png",
     "color": {
-      "1": "#ffb563",
-      "2": "#e7be63",
+      "1": "#f563e1",
+      "2": "#dc63d0",
       "3": "",
       "4": "",
       "5": "",
@@ -39,8 +39,8 @@
     "hideCursor": false,
     "separator": ": ",
     "color": {
-      "keys": "#ffb599",
-      "title": "#e7beaf",
+      "keys": "#f5b2e1",
+      "title": "#dcbed0",
       "output": "",
       "separator": ""
     },
@@ -72,8 +72,8 @@
       ],
       "ndigits": 0,
       "color": {
-        "green": "#d4c78e",
-        "yellow": "#ffb599",
+        "green": "#f5b9a3",
+        "yellow": "#f5b2e1",
         "red": "#ffb4ab"
       },
       "spaceBeforeUnit": "default",
